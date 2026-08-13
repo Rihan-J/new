@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: whatsapp-ai-bot
+    env: docker
+    plan: free
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false # You must set this in the Render dashboard!
+      - key: MODEL
+        value: "openai/gpt-oss-120b"
